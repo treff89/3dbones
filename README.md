@@ -124,5 +124,5 @@ hosted on Cloudflare Pages (build command `npm run build`, output directory `dis
 
 ## Licence
 
-MIT. Third-party: three.js, dicom-parser, fflate, meshoptimizer, CharLS and OpenJPEG codec builds by Cornerstone
+[GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0). Third-party parts keep their own licences: three.js, dicom-parser, fflate, meshoptimizer, CharLS and OpenJPEG codec builds by Cornerstone
 (all MIT/BSD).
